@@ -4,6 +4,12 @@
 
 Software development student at IMS Basel, based in Basel, Switzerland. Swiss-Albanian, roots in Macedonia.
 
+## PromptPrinter
+
+Turns a rough idea into one finished prompt that works in any AI. Web app, CLI and MCP server, open source.
+
+[Code](https://github.com/BajKasum/PromptPrinter) · [Live demo](https://promptprinter.app)
+
 ![Tech stack](https://skillicons.dev/icons?i=php,laravel,cs,java,postgres,python,docker)
 
 **Main Focus & Current Stack:** PHP, Laravel, Docker
